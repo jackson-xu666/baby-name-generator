@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>宝宝取名助手 🌸</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>👶 宝宝取名助手</h1>
+            <p class="subtitle">给宝贝一个温暖的名字</p>
+        </header>
+
+        <div class="input-section">
+            <div class="input-group">
+                <label for="surname">🏠 姓氏</label>
+                <input type="text" id="surname" placeholder="请输入姓氏，如：李" maxlength="2">
+            </div>
+
+            <div class="input-group">
+                <label>🎀 性别</label>
+                <div class="gender-options">
+                    <label class="gender-btn">
+                        <input type="radio" name="gender" value="male">
+                        <span>👦 男宝</span>
+                    </label>
+                    <label class="gender-btn">
+                        <input type="radio" name="gender" value="female">
+                        <span>👧 女宝</span>
+                    </label>
+                    <label class="gender-btn">
+                        <input type="radio" name="gender" value="neutral" checked>
+                        <span>🧸 通用</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="input-group">
+                <label for="nameCount">📊 生成数量</label>
+                <select id="nameCount">
+                    <option value="5">5个</option>
+                    <option value="10" selected>10个</option>
+                    <option value="20">20个</option>
+                </select>
+            </div>
+
+            <button id="generateBtn" class="generate-btn">
+                ✨ 开始取名
+            </button>
+        </div>
+
+        <div id="results" class="results-section">
+            <h2 id="resultsTitle">生成的名字</h2>
+            <div id="nameList" class="name-list"></div>
+        </div>
+
+        <div id="favorites" class="favorites-section">
+            <div class="favorites-header">
+                <h2>❤️ 收藏的名字</h2>
+                <button id="clearFavorites" class="clear-btn" style="display: none;">清空</button>
+            </div>
+            <div id="favoriteList" class="name-list"></div>
+            <p id="emptyFavorites" class="empty-hint">暂无收藏</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
